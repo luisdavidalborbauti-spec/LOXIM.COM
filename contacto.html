@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+
+<title>Contacto - LOXIM</title>
+</head>
+
+<body>
+
+<header class="navbar">
+    <img src="logo.jpeg" class="logo">
+
+    <nav class="menu">
+        <a href="Inicio.html">Inicio</a>
+    </nav>
+
+</header>
+
+<section class="contacto">
+
+    <div class="contacto-texto">
+        <p class="subtitulo">CONTACTO</p>
+
+        <h1>
+            Hablemos sobre<br>
+            tu <span>próximo proyecto</span>
+        </h1>
+
+        <p>
+            Estamos listos para ayudarte a llevar tu negocio al siguiente nivel.
+        </p>
+        
+        <div class="info-contacto">
+
+            <div class="item-contacto">
+                <img src="whatsapp.jpeg">
+                <div>
+                    <h4>WhatsApp</h4>
+                    <span class="verde">+52 55 1234 5678</span>
+                    <p>Respuesta rápida</p>
+                </div>
+            </div>
+
+            <div class="item-contacto">
+                <img src="email.jpeg">
+                <div>
+                    <h4>Email</h4>
+                    <span class="azul">loximoffcial@gmail.com</span>
+                    <p>Te respondemos en menos de 24h</p>
+                </div>
+            </div>
+
+            <div class="item-contacto">
+                <img src="ubicacion.jpeg">
+                <div>
+                    <h4>Ubicación</h4>
+                    <span class="morado">Av. Juarez no. 42 colonia Centro, Tequixquiac, Estado de México</span>
+                    <p>Atendemos a todo México y LATAM</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="formulario">
+        <form action="https://formspree.io/f/mkoyzqon" method="POST" class="formulario">
+
+    <h3>Envíanos un mensaje</h3>
+
+    <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+    <input type="email" name="email" placeholder="Correo electrónico" required>
+
+    <input type="text" name="negocio" placeholder="Nombre de tu negocio">
+
+    <select name="servicio">
+        <option>Servicio de interés</option>
+        <option>Redes Sociales</option>
+        <option>Publicidad</option>
+        <option>Diseño de Contenido</option>
+    </select>
+
+    <textarea name="mensaje" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+
+    <button type="submit">
+        Enviar mensaje
+    </button>
+
+</form>
+<p class="mensaje-ok">
+    ✅ Tu mensaje fue enviado correctamente
+</p>
+
+
+    </div>
+
+</section>
+
+</body>
+</html>

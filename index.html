@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilo.css">
+    <title>LOXIM.com</title>
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <img src="logo.jpeg" class="logo">
+
+    <nav class="menu">
+        <a href="#" class="activo">Inicio</a>
+        <a href="Nosotros.html">Nosotros</a>
+        <a href="Servicios.html">Servicios</a>
+        <a href="proceso.html">Proceso</a>
+        <a href="planes.html">Planes</a>
+    </nav>
+
+    <a href="contacto.html" class="btn-nav">Cotizar ahora</a>
+
+</header>
+
+<section class="hero">
+
+    <div class="texto">
+        <p class="subtitulo">PUBLICIDAD DIGITAL</p>
+        <h1>
+            Impulsamos tu negocio,<br>
+            <span>iluminamos tu marca</span>
+        </h1>
+
+        <p>
+            En LOXIM ayudamos a emprendedores y negocios a destacar en internet con estrategias creativas, contenido de calidad y resultados mediblesbody 
+        </p>
+
+        <div class="botones">
+            <button onclick="abrirVideo()" class="btn-video">
+                ▶ Conócenos más
+            </button>
+
+            <div id="modalVideo" class="modal">
+                <span onclick="cerrarVideo()" class="cerrar">✕</span>
+
+                <div class="video-container">
+                    <video controls id="miVideo">
+                        <source src="Video.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <script>
+                    function abrirVideo() {
+                        document.getElementById("modalVideo").style.display = "flex";
+                    }
+
+                    function cerrarVideo() {
+                        let modal = document.getElementById("modalVideo");
+                        let video = document.getElementById("miVideo");
+
+                        modal.style.display = "none"
+                        video.pause();
+                    }
+                </script>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="imagen">
+        <img src="imagen.jpeg" alt="">
+    </div>
+
+</section>
+
+<div class="logos">
+    <div class="logo-item">
+        <img src="imagen1.jpeg">
+        <p>Estrategias personalizadas</p>
+    </div>
+
+    <div class="logo-item">
+        <img src="imagen2.jpeg">
+        <p>Atención rápida y cercana</p>
+    </div>
+
+    <div class="logo-item">
+        <img src="imagen3.jpeg">
+        <p>Resultados medibles</p>
+    </div>
+
+    <div class="logo-item">
+        <img src="imagen4.jpeg">
+        <p>Creatividad que destaca</p>
+    </div>
+
+    <div class="logo-item">
+        <img src="imagen5.jpeg">
+        <p>Compromiso con tu éxito</p>
+    </div>
+</div>
+
+</body>
+</html>
